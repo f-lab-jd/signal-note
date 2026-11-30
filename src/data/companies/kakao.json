@@ -6,11 +6,11 @@
   "market": "KOSPI",
   "sector": "인터넷·플랫폼",
   "metrics": {
-    "marketCap": 138659,
-    "per": 36.4,
-    "pbr": 1.17,
+    "marketCap": 139324,
+    "per": 36.57,
+    "pbr": 1.18,
     "roe": null,
-    "dividendYield": 0.25,
+    "dividendYield": 0.24,
     "foreignOwnership": 28.61,
     "weekRange52": {
       "low": 28300,
@@ -1111,14 +1111,18 @@
     {
       "date": "2026-11-27",
       "close": 31300
+    },
+    {
+      "date": "2026-11-30",
+      "close": 31450
     }
   ],
-  "dayChangePercent": 3.64,
-  "fiveDayChangePercent": 2.12,
+  "dayChangePercent": 1.29,
+  "fiveDayChangePercent": 8.08,
   "consensus": {
     "targetPrice": 43421,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-11-29"
+  "lastUpdated": "2026-11-30"
 }
