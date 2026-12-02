@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "게임",
   "metrics": {
-    "marketCap": 94831,
-    "per": 24.2,
-    "pbr": 1.31,
+    "marketCap": 90329,
+    "per": 23.05,
+    "pbr": 1.25,
     "roe": null,
-    "dividendYield": 1.06,
-    "foreignOwnership": 43.45,
+    "dividendYield": 1.08,
+    "foreignOwnership": 43.42,
     "weekRange52": {
       "low": 173000,
       "high": 303500
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-10-27",
-      "close": 285000
-    },
     {
       "date": "2025-10-28",
       "close": 283000
@@ -1096,14 +1092,22 @@
     {
       "date": "2026-11-30",
       "close": 208500
+    },
+    {
+      "date": "2026-12-01",
+      "close": 209500
+    },
+    {
+      "date": "2026-12-02",
+      "close": 198600
     }
   ],
-  "dayChangePercent": -0.95,
-  "fiveDayChangePercent": 8.93,
+  "dayChangePercent": -4.29,
+  "fiveDayChangePercent": -2.41,
   "consensus": {
     "targetPrice": 301905,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-11-30"
+  "lastUpdated": "2026-12-02"
 }

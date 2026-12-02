@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "자동차",
   "metrics": {
-    "marketCap": 382214,
-    "per": 5.53,
+    "marketCap": 380262,
+    "per": 5.5,
     "pbr": 0.61,
     "roe": null,
-    "dividendYield": 7.18,
-    "foreignOwnership": 38.52,
+    "dividendYield": 6.89,
+    "foreignOwnership": 38.61,
     "weekRange52": {
       "low": 83800,
       "high": 212500
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-10-27",
-      "close": 114800
-    },
     {
       "date": "2025-10-28",
       "close": 113600
@@ -1096,14 +1092,22 @@
     {
       "date": "2026-11-30",
       "close": 97900
+    },
+    {
+      "date": "2026-12-01",
+      "close": 98800
+    },
+    {
+      "date": "2026-12-02",
+      "close": 97400
     }
   ],
-  "dayChangePercent": 3.38,
-  "fiveDayChangePercent": 13.05,
+  "dayChangePercent": -1.32,
+  "fiveDayChangePercent": 2.74,
   "consensus": {
-    "targetPrice": 155583,
+    "targetPrice": 154750,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-11-30"
+  "lastUpdated": "2026-12-02"
 }
