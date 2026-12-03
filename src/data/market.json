@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5351.32,
-      "changePercent": 1.26
+      "value": 5518.27,
+      "changePercent": 3.17
     },
     {
       "label": "KOSDAQ",
-      "value": 736.6,
-      "changePercent": 0.67
+      "value": 756.13,
+      "changePercent": 3.27
     },
     {
       "label": "USD/KRW",
-      "value": 1327.18,
-      "changePercent": -0.53
+      "value": 1326.77,
+      "changePercent": -0.03
     }
   ],
-  "lastUpdated": "2026-12-02",
-  "todaySignal": "수요 시그널 12월 2일, 코스닥은 내렸는데 오른 종목이 더 많았어요"
+  "lastUpdated": "2026-12-03",
+  "todaySignal": "모닝 숫자 12월 3일, 외국인 나흘째 샀는데 밤사이 미국 반도체는 2.6% 내렸어요"
 }
