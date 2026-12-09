@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5328.41,
-      "changePercent": 2.0
+      "value": 5260.88,
+      "changePercent": -1.27
     },
     {
       "label": "KOSDAQ",
-      "value": 729.53,
-      "changePercent": 3.15
+      "value": 724.63,
+      "changePercent": -0.67
     },
     {
       "label": "USD/KRW",
-      "value": 1312.79,
-      "changePercent": -0.37
+      "value": 1318.9,
+      "changePercent": 0.47
     }
   ],
-  "lastUpdated": "2026-12-08",
-  "todaySignal": "모닝 숫자 12월 8일, 반도체가 이틀 밤 10% 빠질 때 코스피는 0.3%만 내줬어요"
+  "lastUpdated": "2026-12-09",
+  "todaySignal": "모닝 숫자 12월 10일, 연준이 금리를 올린 밤 반도체는 3.3% 뛰었어요"
 }

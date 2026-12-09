@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "보험",
   "metrics": {
-    "marketCap": 254044,
-    "per": 13.11,
+    "marketCap": 254937,
+    "per": 13.15,
     "pbr": 0.76,
     "roe": null,
-    "dividendYield": 3.45,
-    "foreignOwnership": 56.88,
+    "dividendYield": 3.4,
+    "foreignOwnership": 56.89,
     "weekRange52": {
       "low": 419000,
       "high": 757000
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-03",
-      "close": 442500
-    },
     {
       "date": "2025-11-04",
       "close": 444500
@@ -1100,14 +1096,18 @@
     {
       "date": "2026-12-08",
       "close": 569000
+    },
+    {
+      "date": "2026-12-09",
+      "close": 571000
     }
   ],
-  "dayChangePercent": 0.71,
-  "fiveDayChangePercent": 0.53,
+  "dayChangePercent": -0.52,
+  "fiveDayChangePercent": -0.35,
   "consensus": {
     "targetPrice": 743250,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-09"
 }
