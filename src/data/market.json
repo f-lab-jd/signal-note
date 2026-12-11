@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5260.88,
-      "changePercent": -1.27
+      "value": 5138.88,
+      "changePercent": -3.97
     },
     {
       "label": "KOSDAQ",
-      "value": 724.63,
-      "changePercent": -0.67
+      "value": 710.89,
+      "changePercent": -3.12
     },
     {
       "label": "USD/KRW",
-      "value": 1318.9,
-      "changePercent": 0.47
+      "value": 1325.55,
+      "changePercent": 0.5
     }
   ],
-  "lastUpdated": "2026-12-09",
-  "todaySignal": "모닝 숫자 12월 10일, 연준이 금리를 올린 밤 반도체는 3.3% 뛰었어요"
+  "lastUpdated": "2026-12-11",
+  "todaySignal": "모닝 숫자 12월 11일, 미국 반도체가 4.7% 빠진 밤 브로드컴만 2.0% 올랐어요"
 }
