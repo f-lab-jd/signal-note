@@ -6,12 +6,12 @@
   "market": "KOSDAQ",
   "sector": "2차전지소재",
   "metrics": {
-    "marketCap": 102453,
-    "per": 856.76,
+    "marketCap": 102560,
+    "per": 857.66,
     "pbr": 5.83,
     "roe": null,
     "dividendYield": 0.1,
-    "foreignOwnership": 14.59,
+    "foreignOwnership": 14.57,
     "weekRange52": {
       "low": 75100,
       "high": 260000
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-06",
-      "close": 155512
-    },
     {
       "date": "2025-11-07",
       "close": 148721
@@ -1099,15 +1095,15 @@
     },
     {
       "date": "2026-12-11",
-      "close": 95100
+      "close": 95200
     }
   ],
-  "dayChangePercent": -3.94,
-  "fiveDayChangePercent": 5.67,
+  "dayChangePercent": -3.84,
+  "fiveDayChangePercent": 5.78,
   "consensus": {
     "targetPrice": 130786,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-11"
+  "lastUpdated": "2026-12-12"
 }
