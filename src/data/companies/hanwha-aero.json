@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "방산",
   "metrics": {
-    "marketCap": 364038,
-    "per": 24.89,
-    "pbr": 3.26,
+    "marketCap": 341865,
+    "per": 23.37,
+    "pbr": 3.06,
     "roe": null,
-    "dividendYield": 0.97,
-    "foreignOwnership": 45.1,
+    "dividendYield": 1.0,
+    "foreignOwnership": 45.09,
     "weekRange52": {
       "low": 567000,
       "high": 1713000
@@ -1092,14 +1092,22 @@
     {
       "date": "2026-12-11",
       "close": 706000
+    },
+    {
+      "date": "2026-12-14",
+      "close": 699000
+    },
+    {
+      "date": "2026-12-15",
+      "close": 663000
     }
   ],
-  "dayChangePercent": -2.22,
-  "fiveDayChangePercent": -3.02,
+  "dayChangePercent": -5.01,
+  "fiveDayChangePercent": -7.27,
   "consensus": {
-    "targetPrice": 1203810,
+    "targetPrice": 1189000,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-13"
+  "lastUpdated": "2026-12-15"
 }

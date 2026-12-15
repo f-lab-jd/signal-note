@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "금융",
   "metrics": {
-    "marketCap": 401344,
-    "per": 7.47,
-    "pbr": 0.67,
+    "marketCap": 363386,
+    "per": 6.77,
+    "pbr": 0.61,
     "roe": null,
-    "dividendYield": 3.39,
-    "foreignOwnership": 61.48,
+    "dividendYield": 3.58,
+    "foreignOwnership": 61.41,
     "weekRange52": {
       "low": 74600,
       "high": 116500
@@ -1092,14 +1092,22 @@
     {
       "date": "2026-12-11",
       "close": 86700
+    },
+    {
+      "date": "2026-12-14",
+      "close": 86000
+    },
+    {
+      "date": "2026-12-15",
+      "close": 78500
     }
   ],
-  "dayChangePercent": -5.25,
-  "fiveDayChangePercent": -1.14,
+  "dayChangePercent": -9.25,
+  "fiveDayChangePercent": -14.11,
   "consensus": {
     "targetPrice": 133550,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-13"
+  "lastUpdated": "2026-12-15"
 }
