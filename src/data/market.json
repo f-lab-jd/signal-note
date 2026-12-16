@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 4942.45,
-      "changePercent": -3.68
+      "value": 5024.34,
+      "changePercent": 0.29
     },
     {
       "label": "KOSDAQ",
-      "value": 724.21,
-      "changePercent": -1.36
+      "value": 733.72,
+      "changePercent": -0.92
     },
     {
       "label": "USD/KRW",
-      "value": 1324.77,
-      "changePercent": -0.06
+      "value": 1340.71,
+      "changePercent": 1.2
     }
   ],
-  "lastUpdated": "2026-12-15",
-  "todaySignal": "모닝 숫자 12월 15일, D램 수출가 166% 뛴 아침에 미국 반도체는 3.1% 빠졌습니다"
+  "lastUpdated": "2026-12-16",
+  "todaySignal": "수요 시그널 12월 16일, 외국인이 8일 만에 10조 팔 때 코스닥은 올랐습니다"
 }
