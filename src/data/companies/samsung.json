@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "반도체·전자제품",
   "metrics": {
-    "marketCap": 10061445,
-    "per": 5.41,
-    "pbr": 1.85,
+    "marketCap": 10219295,
+    "per": 5.5,
+    "pbr": 1.88,
     "roe": null,
     "dividendYield": 3.44,
-    "foreignOwnership": 45.66,
+    "foreignOwnership": 45.64,
     "weekRange52": {
       "low": 103300,
       "high": 380000
@@ -1118,11 +1118,11 @@
     },
     {
       "date": "2026-12-16",
-      "close": 172300
+      "close": 174800
     }
   ],
-  "dayChangePercent": 0.35,
-  "fiveDayChangePercent": -5.54,
+  "dayChangePercent": 1.81,
+  "fiveDayChangePercent": -4.17,
   "consensus": {
     "targetPrice": 460000,
     "rating": "매수",

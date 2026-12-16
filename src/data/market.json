@@ -2,18 +2,18 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5024.34,
-      "changePercent": 0.29
+      "value": 5039.69,
+      "changePercent": 0.59
     },
     {
       "label": "KOSDAQ",
-      "value": 733.72,
-      "changePercent": -0.92
+      "value": 732.52,
+      "changePercent": -1.08
     },
     {
       "label": "USD/KRW",
       "value": 1340.71,
-      "changePercent": 1.2
+      "changePercent": 0.0
     }
   ],
   "lastUpdated": "2026-12-16",
