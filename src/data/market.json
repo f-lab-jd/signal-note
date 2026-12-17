@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5039.69,
-      "changePercent": 0.59
+      "value": 5153.66,
+      "changePercent": 2.26
     },
     {
       "label": "KOSDAQ",
-      "value": 732.52,
-      "changePercent": -1.08
+      "value": 743.46,
+      "changePercent": 1.49
     },
     {
       "label": "USD/KRW",
-      "value": 1340.71,
-      "changePercent": 0.0
+      "value": 1353.95,
+      "changePercent": 0.99
     }
   ],
-  "lastUpdated": "2026-12-16",
-  "todaySignal": "수요 시그널 12월 16일, 외국인이 8일 만에 10조 팔 때 코스닥은 올랐습니다"
+  "lastUpdated": "2026-12-17",
+  "todaySignal": "모닝 숫자 12월 17일, 미국 반도체 6.0% 뛴 밤 원/달러는 1,356원을 넘겼습니다"
 }

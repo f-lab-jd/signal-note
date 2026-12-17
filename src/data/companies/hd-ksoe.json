@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "조선",
   "metrics": {
-    "marketCap": 177641,
-    "per": 5.17,
-    "pbr": 1.19,
+    "marketCap": 173040,
+    "per": 5.03,
+    "pbr": 1.16,
     "roe": null,
-    "dividendYield": 6.05,
-    "foreignOwnership": 32.67,
+    "dividendYield": 6.27,
+    "foreignOwnership": 32.72,
     "weekRange52": {
       "low": 211500,
       "high": 488000
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-11",
-      "close": 418000
-    },
     {
       "date": "2025-11-12",
       "close": 426000
@@ -1100,14 +1096,18 @@
     {
       "date": "2026-12-16",
       "close": 251000
+    },
+    {
+      "date": "2026-12-17",
+      "close": 244500
     }
   ],
-  "dayChangePercent": -2.71,
-  "fiveDayChangePercent": -2.14,
+  "dayChangePercent": -1.81,
+  "fiveDayChangePercent": -3.36,
   "consensus": {
     "targetPrice": 437688,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-16"
+  "lastUpdated": "2026-12-17"
 }

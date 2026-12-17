@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "철강",
   "metrics": {
-    "marketCap": 216726,
-    "per": 18.75,
+    "marketCap": 215537,
+    "per": 18.65,
     "pbr": 0.37,
     "roe": null,
-    "dividendYield": 3.1,
-    "foreignOwnership": 31.07,
+    "dividendYield": 3.11,
+    "foreignOwnership": 31.04,
     "weekRange52": {
       "low": 239500,
       "high": 542000
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-11",
-      "close": 303000
-    },
     {
       "date": "2025-11-12",
       "close": 318500
@@ -1100,14 +1096,18 @@
     {
       "date": "2026-12-16",
       "close": 273500
+    },
+    {
+      "date": "2026-12-17",
+      "close": 272000
     }
   ],
-  "dayChangePercent": -0.36,
-  "fiveDayChangePercent": -4.2,
+  "dayChangePercent": -0.37,
+  "fiveDayChangePercent": -5.06,
   "consensus": {
     "targetPrice": 466111,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-16"
+  "lastUpdated": "2026-12-17"
 }
