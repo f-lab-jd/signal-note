@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5153.66,
-      "changePercent": 2.26
+      "value": 5150.48,
+      "changePercent": -0.06
     },
     {
       "label": "KOSDAQ",
-      "value": 743.46,
-      "changePercent": 1.49
+      "value": 746.92,
+      "changePercent": 0.47
     },
     {
       "label": "USD/KRW",
-      "value": 1353.95,
-      "changePercent": 0.99
+      "value": 1342.95,
+      "changePercent": -0.81
     }
   ],
-  "lastUpdated": "2026-12-17",
-  "todaySignal": "모닝 숫자 12월 17일, 미국 반도체 6.0% 뛴 밤 원/달러는 1,356원을 넘겼습니다"
+  "lastUpdated": "2026-12-18",
+  "todaySignal": "모닝 숫자 12월 18일, SOX 1만선 돌파 직후 마이크론은 호실적에도 시간외 4.9% 밀렸습니다"
 }

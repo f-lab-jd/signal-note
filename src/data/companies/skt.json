@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "통신",
   "metrics": {
-    "marketCap": 155293,
-    "per": 11.78,
-    "pbr": 1.0,
+    "marketCap": 154864,
+    "per": 11.74,
+    "pbr": 0.99,
     "roe": null,
     "dividendYield": null,
-    "foreignOwnership": 34.6,
+    "foreignOwnership": 34.72,
     "weekRange52": {
       "low": 52200,
       "high": 140300
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-12",
-      "close": 54100
-    },
     {
       "date": "2025-11-13",
       "close": 54100
@@ -1100,14 +1096,18 @@
     {
       "date": "2026-12-17",
       "close": 72300
+    },
+    {
+      "date": "2026-12-18",
+      "close": 72100
     }
   ],
-  "dayChangePercent": 0.56,
-  "fiveDayChangePercent": -1.77,
+  "dayChangePercent": 0.28,
+  "fiveDayChangePercent": -0.28,
   "consensus": {
     "targetPrice": 122142,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-17"
+  "lastUpdated": "2026-12-18"
 }
