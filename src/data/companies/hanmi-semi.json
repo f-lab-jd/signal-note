@@ -22,10 +22,6 @@
   },
   "priceHistory": [
     {
-      "date": "2025-11-13",
-      "close": 133500
-    },
-    {
       "date": "2025-11-14",
       "close": 125600
     },
@@ -1109,5 +1105,5 @@
     "rating": "매수",
     "analystCount": 0
   },
-  "lastUpdated": "2026-12-18"
+  "lastUpdated": "2026-12-19"
 }
