@@ -6,12 +6,12 @@
   "market": "KOSPI",
   "sector": "2차전지",
   "metrics": {
-    "marketCap": 363481,
-    "per": 65.53,
+    "marketCap": 363867,
+    "per": 65.6,
     "pbr": 1.62,
     "roe": null,
     "dividendYield": null,
-    "foreignOwnership": 25.88,
+    "foreignOwnership": 25.83,
     "weekRange52": {
       "low": 259000,
       "high": 820000
@@ -1092,14 +1092,18 @@
     {
       "date": "2026-12-18",
       "close": 470500
+    },
+    {
+      "date": "2026-12-21",
+      "close": 471000
     }
   ],
-  "dayChangePercent": -0.84,
-  "fiveDayChangePercent": 2.28,
+  "dayChangePercent": 0.21,
+  "fiveDayChangePercent": -2.48,
   "consensus": {
     "targetPrice": 768429,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-21"
 }
