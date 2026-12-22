@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5290.34,
-      "changePercent": 2.72
+      "value": 5173.41,
+      "changePercent": -2.21
     },
     {
       "label": "KOSDAQ",
-      "value": 759.19,
-      "changePercent": 1.64
+      "value": 744.27,
+      "changePercent": -1.97
     },
     {
       "label": "USD/KRW",
-      "value": 1342.24,
-      "changePercent": -0.04
+      "value": 1333.08,
+      "changePercent": -0.68
     }
   ],
-  "lastUpdated": "2026-12-21",
-  "todaySignal": "모닝 숫자 12월 21일, 나스닥 1.9% 뛴 밤 마이크론은 6.2% 빠졌습니다"
+  "lastUpdated": "2026-12-22",
+  "todaySignal": "모닝 숫자 12월 22일, 미 10년물 5.02% 넘은 밤 반도체 장비주는 3%대 밀렸습니다"
 }

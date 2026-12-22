@@ -6,9 +6,9 @@
   "market": "KOSPI",
   "sector": "화학",
   "metrics": {
-    "marketCap": 189540,
+    "marketCap": 186011,
     "per": null,
-    "pbr": 0.66,
+    "pbr": 0.65,
     "roe": null,
     "dividendYield": 0.75,
     "foreignOwnership": 36.01,
@@ -1096,14 +1096,18 @@
     {
       "date": "2026-12-21",
       "close": 268500
+    },
+    {
+      "date": "2026-12-22",
+      "close": 263500
     }
   ],
-  "dayChangePercent": 0.56,
-  "fiveDayChangePercent": 3.27,
+  "dayChangePercent": -0.75,
+  "fiveDayChangePercent": 3.13,
   "consensus": {
     "targetPrice": 346583,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-21"
+  "lastUpdated": "2026-12-22"
 }
