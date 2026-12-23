@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5173.41,
-      "changePercent": -2.21
+      "value": 5223.44,
+      "changePercent": 0.97
     },
     {
       "label": "KOSDAQ",
-      "value": 744.27,
-      "changePercent": -1.97
+      "value": 740.53,
+      "changePercent": -0.5
     },
     {
       "label": "USD/KRW",
-      "value": 1333.08,
-      "changePercent": -0.68
+      "value": 1337.54,
+      "changePercent": 0.33
     }
   ],
-  "lastUpdated": "2026-12-22",
-  "todaySignal": "모닝 숫자 12월 22일, 미 10년물 5.02% 넘은 밤 반도체 장비주는 3%대 밀렸습니다"
+  "lastUpdated": "2026-12-23",
+  "todaySignal": "수요 시그널 12월 23일, 코스피 2.2% 빠진 날 오른 종목이 더 많았습니다"
 }

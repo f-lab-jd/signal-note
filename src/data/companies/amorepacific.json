@@ -6,11 +6,11 @@
   "market": "KOSPI",
   "sector": "화장품",
   "metrics": {
-    "marketCap": 79550,
-    "per": 34.0,
-    "pbr": 1.68,
+    "marketCap": 80252,
+    "per": 34.3,
+    "pbr": 1.7,
     "roe": null,
-    "dividendYield": 0.93,
+    "dividendYield": 0.91,
     "foreignOwnership": 26.19,
     "weekRange52": {
       "low": 94000,
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-17",
-      "close": 127200
-    },
     {
       "date": "2025-11-18",
       "close": 123600
@@ -1100,14 +1096,18 @@
     {
       "date": "2026-12-22",
       "close": 136000
+    },
+    {
+      "date": "2026-12-23",
+      "close": 137200
     }
   ],
-  "dayChangePercent": 1.57,
-  "fiveDayChangePercent": -3.82,
+  "dayChangePercent": 0.44,
+  "fiveDayChangePercent": -1.15,
   "consensus": {
     "targetPrice": 184227,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-22"
+  "lastUpdated": "2026-12-23"
 }
