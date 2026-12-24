@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5223.44,
-      "changePercent": 0.97
+      "value": 5246.43,
+      "changePercent": 0.44
     },
     {
       "label": "KOSDAQ",
-      "value": 740.53,
-      "changePercent": -0.5
+      "value": 737.23,
+      "changePercent": -0.45
     },
     {
       "label": "USD/KRW",
-      "value": 1337.54,
-      "changePercent": 0.33
+      "value": 1338.19,
+      "changePercent": 0.05
     }
   ],
-  "lastUpdated": "2026-12-23",
-  "todaySignal": "수요 시그널 12월 23일, 코스피 2.2% 빠진 날 오른 종목이 더 많았습니다"
+  "lastUpdated": "2026-12-24",
+  "todaySignal": "모닝 숫자 12월 24일, 코스피 외국인이 14거래일 만에 산 금액은 206억원입니다"
 }
