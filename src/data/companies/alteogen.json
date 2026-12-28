@@ -6,12 +6,12 @@
   "market": "KOSDAQ",
   "sector": "바이오",
   "metrics": {
-    "marketCap": 123037,
-    "per": 58.34,
-    "pbr": 22.8,
+    "marketCap": 120669,
+    "per": 57.22,
+    "pbr": 22.36,
     "roe": null,
     "dividendYield": 0.16,
-    "foreignOwnership": 17.12,
+    "foreignOwnership": 17.19,
     "weekRange52": {
       "low": 152500,
       "high": 541000
@@ -1088,14 +1088,18 @@
     {
       "date": "2026-12-24",
       "close": 176600
+    },
+    {
+      "date": "2026-12-28",
+      "close": 173200
     }
   ],
-  "dayChangePercent": -2.05,
-  "fiveDayChangePercent": -0.67,
+  "dayChangePercent": -1.76,
+  "fiveDayChangePercent": -5.82,
   "consensus": {
     "targetPrice": 391667,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-27"
+  "lastUpdated": "2026-12-28"
 }

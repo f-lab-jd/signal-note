@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5246.43,
-      "changePercent": 0.44
+      "value": 5139.09,
+      "changePercent": -2.05
     },
     {
       "label": "KOSDAQ",
-      "value": 737.23,
-      "changePercent": -0.45
+      "value": 737.7,
+      "changePercent": 0.06
     },
     {
       "label": "USD/KRW",
-      "value": 1335.21,
-      "changePercent": -0.01
+      "value": 1333.8,
+      "changePercent": -0.11
     }
   ],
-  "lastUpdated": "2026-12-27",
-  "todaySignal": "토요 리포트 | 12/21주 숫자 5: 삼성전자 3.1% 오른 주, SK하이닉스는 3.8% 내렸다"
+  "lastUpdated": "2026-12-28",
+  "todaySignal": "모닝 숫자 12월 28일, 코스피 기관이 1조 5,421억원을 샀는데 0.4%만 올랐습니다"
 }
