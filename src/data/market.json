@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5139.09,
-      "changePercent": -2.05
+      "value": 5238.44,
+      "changePercent": 1.93
     },
     {
       "label": "KOSDAQ",
-      "value": 737.7,
-      "changePercent": 0.06
+      "value": 761.8,
+      "changePercent": 3.27
     },
     {
       "label": "USD/KRW",
-      "value": 1333.8,
-      "changePercent": -0.11
+      "value": 1338.6,
+      "changePercent": 0.36
     }
   ],
-  "lastUpdated": "2026-12-28",
-  "todaySignal": "모닝 숫자 12월 28일, 코스피 기관이 1조 5,421억원을 샀는데 0.4%만 올랐습니다"
+  "lastUpdated": "2026-12-29",
+  "todaySignal": "모닝 숫자 12월 29일, 코스피 배당락으로 이론상 최대 60포인트 내립니다"
 }
