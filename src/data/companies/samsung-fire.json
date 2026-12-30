@@ -10,8 +10,8 @@
     "per": 13.87,
     "pbr": 0.8,
     "roe": null,
-    "dividendYield": 3.23,
-    "foreignOwnership": 57.36,
+    "dividendYield": 3.24,
+    "foreignOwnership": 57.38,
     "weekRange52": {
       "low": 419000,
       "high": 757000
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-24",
-      "close": 473000
-    },
     {
       "date": "2025-11-25",
       "close": 473000
@@ -1096,14 +1092,18 @@
     {
       "date": "2026-12-29",
       "close": 602000
+    },
+    {
+      "date": "2026-12-30",
+      "close": 602000
     }
   ],
-  "dayChangePercent": -0.17,
-  "fiveDayChangePercent": 2.91,
+  "dayChangePercent": 0.0,
+  "fiveDayChangePercent": 3.26,
   "consensus": {
     "targetPrice": 743467,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-29"
+  "lastUpdated": "2026-12-30"
 }

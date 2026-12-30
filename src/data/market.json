@@ -2,20 +2,20 @@
   "indices": [
     {
       "label": "KOSPI",
-      "value": 5238.44,
-      "changePercent": 1.93
+      "value": 5177.8,
+      "changePercent": -1.16
     },
     {
       "label": "KOSDAQ",
-      "value": 761.8,
-      "changePercent": 3.27
+      "value": 779.11,
+      "changePercent": 2.27
     },
     {
       "label": "USD/KRW",
-      "value": 1338.6,
-      "changePercent": 0.36
+      "value": 1331.34,
+      "changePercent": -0.54
     }
   ],
-  "lastUpdated": "2026-12-29",
-  "todaySignal": "모닝 숫자 12월 29일, 코스피 배당락으로 이론상 최대 60포인트 내립니다"
+  "lastUpdated": "2026-12-30",
+  "todaySignal": "일일 예측 채점을 마칩니다, 32승 37패 기록과 1월 새 구성 안내"
 }
