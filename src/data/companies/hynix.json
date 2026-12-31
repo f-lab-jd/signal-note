@@ -41,10 +41,6 @@
   },
   "priceHistory": [
     {
-      "date": "2025-11-25",
-      "close": 519000
-    },
-    {
       "date": "2025-11-26",
       "close": 524000
     },
@@ -1120,9 +1116,9 @@
   "dayChangePercent": -2.42,
   "fiveDayChangePercent": -3.5,
   "consensus": {
-    "targetPrice": 2920952,
+    "targetPrice": 2868571,
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-30"
+  "lastUpdated": "2026-12-31"
 }

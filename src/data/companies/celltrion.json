@@ -10,7 +10,7 @@
     "per": 41.75,
     "pbr": 3.05,
     "roe": null,
-    "dividendYield": 0.32,
+    "dividendYield": null,
     "foreignOwnership": 26.36,
     "weekRange52": {
       "low": 157700,
@@ -21,10 +21,6 @@
     "annual": []
   },
   "priceHistory": [
-    {
-      "date": "2025-11-25",
-      "close": 173952
-    },
     {
       "date": "2025-11-26",
       "close": 178623
@@ -1105,5 +1101,5 @@
     "rating": "매수",
     "analystCount": 5
   },
-  "lastUpdated": "2026-12-30"
+  "lastUpdated": "2026-12-31"
 }
